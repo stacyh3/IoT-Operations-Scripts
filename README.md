@@ -55,7 +55,7 @@ The script is designed to be mostly idempotent and safe to rerun.
 
 ## Architecture Overview
 
-```mermaid
+``` mermaid
 flowchart LR
   subgraph LocalHost[Local Linux or WSL Host]
     U[Operator]
@@ -69,7 +69,7 @@ flowchart LR
   subgraph Azure[Azure Subscription]
     ARC[Azure Arc Connected Cluster]
     RG[Resource Group]
-    SA[Storage Account (HNS)]
+    SA[Storage Account]
     EG[Event Grid Namespace]
     SR[Schema Registry]
     DR[Device Registry]
